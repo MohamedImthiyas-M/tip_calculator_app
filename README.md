@@ -10,7 +10,7 @@ An interactive single-screen Flutter bill and tip calculator built with `Statefu
 
 <!-- Upload your mobile preview screenshot to the repo root as screenshot.png -->
 <p align="center">
-  <img src="screenshot.png" alt="Tip Calculator App mobile preview" width="320" />
+  <img src="Screenshot.png" alt="Tip Calculator App mobile preview" width="320" />
 </p>
 
 ## Features
